@@ -1,0 +1,1 @@
+A Mac-OS style virtual PC i made to store files and open them anywhere from the world made it because it looked super cool to have something like that and had a lot applications for instance i used it to do my IT work on school pc and continue in my home and all files were saved
